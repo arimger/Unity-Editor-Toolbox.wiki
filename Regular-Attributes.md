@@ -1,6 +1,15 @@
-All attributes based on built-in class - **PropertyAttribute**. It means they work independently to Toolbox Editor, can be used without limitation without this package, and have priority over all Toolbox attributes. 
+All attributes based on built-in class - **PropertyAttribute**. It means they work independently to Toolbox Editor, can be used without limitation outside this package, and have priority over all Toolbox attributes. You can use only one attribute per property.
 
-#### TagSelectorAttribute
+- [TagSelectorAttribute](#tagselector)
+- [ProgressBarAttribute](#progressbar)
+- [NewLabelAttribute](#newlabel)
+- [MinMaxSliderAttribute](#minmaxslider)
+- [AssetPreviewAttribute](#assetpreview)
+- [AssetPreviewAttribute](#assetpreview)
+- [AssetPreviewAttribute](#assetpreview)
+- [Editor Extras](#editor-extras)
+
+#### TagSelectorAttribute <a name="tagselector"></a>
 
 Supported types: **string**.
 ```csharp
@@ -10,7 +19,7 @@ public string var1;
 
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/tagselector.png)
 
-#### ProgressBarAttribute
+#### ProgressBarAttribute <a name="progressbar"></a>
 
 Supported types: **int**, **float**, **double**.
 ```csharp
@@ -18,10 +27,10 @@ Supported types: **int**, **float**, **double**.
 public float var1 = 80.0f;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/progressbar1.png)\
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/progressbar2.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/progressbar1.png)\
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/progressbar2.png)
 
-#### NewLabelAttribute
+#### NewLabelAttribute <a name="newlabel"></a>
 
 Supported types: **all**.
 ```csharp
@@ -31,11 +40,11 @@ public int[] vars1 = new int[3];
 public float var2 = 25.4f;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/newlabel.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/newlabel.png)
 
 *This attribute will be deprecated and reimplemented as part of the Toolbox attributes.
 
-#### MinMaxSliderAttribute
+#### MinMaxSliderAttribute <a name="minmaxslider"></a>
 
 Supported types: **Vector2**.
 ```csharp
@@ -43,9 +52,9 @@ Supported types: **Vector2**.
 public Vector2 var1;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/minmaxslider.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/minmaxslider.png)
 
-#### AssetPreviewAttribute
+#### AssetPreviewAttribute <a name="assetpreview"></a>
 
 Supported types: any UnityEngine.**Object**.
 ```csharp
@@ -55,16 +64,16 @@ public GameObject var1;
 public Component var2;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/assetpreview.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/assetpreview.png)
 
-#### HideLabelAttribute
+#### HideLabelAttribute <a name="hidelabel"></a>
 
 Supported types: **all**.
 ```csharp
 [HideLabel]
 public Camera var1;
 ```
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/hidelabel.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/hidelabel.png)
 
 #### SuffixAttribute
 
@@ -74,7 +83,7 @@ Supported types: **all**.
 public float var1;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/suffix.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/suffix.png)
 
 #### EnumFlagAttribute
 
@@ -100,14 +109,14 @@ public enum FlagExample
 public FlagExample enumFlag = FlagExample.Flag1 | FlagExample.Flag2 | FlagExample.Flag6;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumflag1.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumflag1.png)
 
 ```csharp
 [EnumFlag(EnumStyle.Button)]
 public FlagExample enumFlag = FlagExample.Flag1 | FlagExample.Flag2 | FlagExample.Flag6;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumflag2.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumflag2.png)
 
 #### NotNullAttribute
 
@@ -117,8 +126,8 @@ Supported types: any UnityEngine.**Object**.
 public Transform var1;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/notnull1.png)\
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/notnull2.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/notnull1.png)\
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/notnull2.png)
 
 *This attribute will be deprecated and reimplemented as part of the Toolbox attributes.
 
@@ -129,8 +138,8 @@ Supported types: **string**.
 [Directory]
 public string var1;
 ```
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/directory1.png)\
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/directory2.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/directory1.png)\
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/directory2.png)
 
 #### SceneNameAttribute
 
@@ -140,8 +149,8 @@ Supported types: **string**.
 public string var1;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/scenename1.png)\
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/scenename2.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/scenename1.png)\
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/scenename2.png)
 
 #### PresetAttribute
 
@@ -154,7 +163,7 @@ private readonly int[] presetValues = new[] { 1, 2, 3, 4, 5 };
 public int presetTarget;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/preset.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/preset.png)
 
 #### SearchableEnumAttribute
 
@@ -164,7 +173,7 @@ Supported types: any **Enum**.
 public KeyCode enumSearch;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumsearch.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumsearch.png)
 
 #### ClampAttribute
 
@@ -184,7 +193,7 @@ Supported types: **string**.
 public string password;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/password.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/password.png)
 
 #### LabelByChildAttribute
 
@@ -211,9 +220,9 @@ public SampleClass1[] vars1;
 public SampleClass1 var1;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/labelbychild1.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/labelbychild1.png)
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/labelbychild2.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/labelbychild2.png)
 
 #### ChildObjectOnlyAttribute
 
@@ -228,7 +237,7 @@ Supported types: **bool**.
 [LeftToggle]
 public bool var1;
 ```
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/lefttoggle.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/lefttoggle.png)
 
 #### FormattedNumberAttribute
 
@@ -238,4 +247,4 @@ Supported types: **int**, **float**, **double**.
 public int bigNumber;
 ```
 
-![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/formattednumber.png)
+![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/formattednumber.png)
