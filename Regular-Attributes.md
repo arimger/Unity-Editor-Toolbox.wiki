@@ -21,6 +21,7 @@ All attributes based on built-in class - **PropertyAttribute**. It means they wo
 - [PrefabObjectOnlyAttribute](#prefabobjectonly)
 - [LeftToggleAttribute](#lefttoggle)
 - [FormattedNumberAttribute](#formattednumber)
+- [LayerAttribute](#layer)
 
 #### TagSelectorAttribute <a name="tagselector"></a>
 
@@ -267,3 +268,11 @@ public int bigNumber;
 ```
 
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/formattednumber.png)
+
+#### LayerAttribute <a name="layer"></a>
+
+Supported types: **int**.
+```csharp
+[Layer]
+public int var1;
+```
