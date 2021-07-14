@@ -8,3 +8,10 @@
 	- Enable/disable Hierarchy overlay, choose allowed information
 	- Enable/disable Project icons or/and assign own directories
 	- Enable/disable Toolbox drawers or/and assign custom drawers
+
+### Requirements
+Unity 2018.x or newer
+
+### Dependencies
+
+[EditorCoroutines](https://docs.unity3d.com/Packages/com.unity.editorcoroutines@0.0/api/Unity.EditorCoroutines.Editor.html)
