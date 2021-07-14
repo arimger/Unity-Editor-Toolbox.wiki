@@ -5,9 +5,22 @@ All attributes based on built-in class - **PropertyAttribute**. It means they wo
 - [NewLabelAttribute](#newlabel)
 - [MinMaxSliderAttribute](#minmaxslider)
 - [AssetPreviewAttribute](#assetpreview)
-- [AssetPreviewAttribute](#assetpreview)
-- [AssetPreviewAttribute](#assetpreview)
-- [Editor Extras](#editor-extras)
+- [HideLabelAttribute](#hidelabel)
+- [SuffixAttribute](#suffix)
+- [EnumFlagAttribute](#enumflag)
+- [NotNullAttribute](#notnull)
+- [DirectoryAttribute](#directory)
+- [SceneNameAttribute](#scenename)
+- [PresetAttribute](#preset)
+- [SearchableEnumAttribute](#searchableenum)
+- [ClampAttribute](#clamp)
+- [PasswordAttribute](#password)
+- [LabelByChildAttribute](#labelbychild)
+- [ChildObjectOnlyAttribute](#childobjectonly)
+- [SceneObjectOnlyAttribute](#sceneobjectonly)
+- [PrefabObjectOnlyAttribute](#prefabobjectonly)
+- [LeftToggleAttribute](#lefttoggle)
+- [FormattedNumberAttribute](#formattednumber)
 
 #### TagSelectorAttribute <a name="tagselector"></a>
 
@@ -75,7 +88,7 @@ public Camera var1;
 ```
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/hidelabel.png)
 
-#### SuffixAttribute
+#### SuffixAttribute <a name="suffix"></a>
 
 Supported types: **all**.
 ```csharp
@@ -85,7 +98,7 @@ public float var1;
 
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/suffix.png)
 
-#### EnumFlagAttribute
+#### EnumFlagAttribute <a name="enumflag"></a>
 
 Supported types: any **Enum** marked with the **FlagsAttribute**.
 ```csharp
@@ -118,7 +131,7 @@ public FlagExample enumFlag = FlagExample.Flag1 | FlagExample.Flag2 | FlagExampl
 
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumflag2.png)
 
-#### NotNullAttribute
+#### NotNullAttribute <a name="notnull"></a>
 
 Supported types: any UnityEngine.**Object**.
 ```csharp
@@ -131,7 +144,7 @@ public Transform var1;
 
 *This attribute will be deprecated and reimplemented as part of the Toolbox attributes.
 
-#### DirectoryAttribute
+#### DirectoryAttribute <a name="directory"></a>
 
 Supported types: **string**.
 ```csharp
@@ -141,7 +154,7 @@ public string var1;
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/directory1.png)\
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/directory2.png)
 
-#### SceneNameAttribute
+#### SceneNameAttribute <a name="scenename"></a>
 
 Supported types: **string**.
 ```csharp
@@ -152,7 +165,7 @@ public string var1;
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/scenename1.png)\
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/scenename2.png)
 
-#### PresetAttribute
+#### PresetAttribute <a name="preset"></a>
 
 Supproted types: **all**.
 Remark: can be used only within classes, structs are not supported.
@@ -165,7 +178,7 @@ public int presetTarget;
 
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/preset.png)
 
-#### SearchableEnumAttribute
+#### SearchableEnumAttribute <a name="searchableenum"></a>
 
 Supported types: any **Enum**.
 ```csharp
@@ -175,7 +188,7 @@ public KeyCode enumSearch;
 
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumsearch.png)
 
-#### ClampAttribute
+#### ClampAttribute <a name="clamp"></a>
 
 Supported types: **int**, **float**, **double**.
 ```csharp
@@ -185,7 +198,7 @@ public double var1;
 
 *This attribute will be deprecated and reimplemented as part of the Toolbox attributes.
 
-#### PasswordAttribute
+#### PasswordAttribute <a name="password"></a>
 
 Supported types: **string**.
 ```csharp
@@ -195,7 +208,7 @@ public string password;
 
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/password.png)
 
-#### LabelByChildAttribute
+#### LabelByChildAttribute <a name="labelbychild"></a>
 
 Supported types: **all**.
 ```csharp
@@ -224,13 +237,19 @@ public SampleClass1 var1;
 
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/labelbychild2.png)
 
-#### ChildObjectOnlyAttribute
+#### ChildObjectOnlyAttribute <a name="childobjectonly"></a>
 
-#### SceneObjectOnlyAttribute
+*This attribute will be deprecated and reimplemented as part of the Toolbox attributes.
 
-#### PrefabObjectOnlyAttribute
+#### SceneObjectOnlyAttribute <a name="sceneobjectonly"></a>
 
-#### LeftToggleAttribute
+*This attribute will be deprecated and reimplemented as part of the Toolbox attributes.
+
+#### PrefabObjectOnlyAttribute <a name="prefabobjectonly"></a>
+
+*This attribute will be deprecated and reimplemented as part of the Toolbox attributes.
+
+#### LeftToggleAttribute <a name="lefttoggle"></a>
 
 Supported types: **bool**.
 ```csharp
@@ -239,7 +258,7 @@ public bool var1;
 ```
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/lefttoggle.png)
 
-#### FormattedNumberAttribute
+#### FormattedNumberAttribute <a name="formattednumber"></a>
 
 Supported types: **int**, **float**, **double**.
 ```csharp
