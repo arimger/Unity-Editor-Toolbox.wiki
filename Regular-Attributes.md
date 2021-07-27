@@ -7,7 +7,7 @@ All attributes based on built-in class - **PropertyAttribute**. It means they wo
 - [AssetPreviewAttribute](#assetpreview)
 - [HideLabelAttribute](#hidelabel)
 - [SuffixAttribute](#suffix)
-- [EnumFlagAttribute](#enumflag)
+- [EnumTogglesAttribute](#enumtoggles)
 - [NotNullAttribute](#notnull)
 - [DirectoryAttribute](#directory)
 - [SceneNameAttribute](#scenename)
@@ -99,9 +99,9 @@ public float var1;
 
 ![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/suffix.png)
 
-#### EnumFlagAttribute <a name="enumflag"></a>
+#### EnumTogglesAttribute <a name="enumtoggles"></a>
 
-Supported types: any **Enum** marked with the **FlagsAttribute**.
+Supported types: **Enum**.
 ```csharp
 [System.Flags]
 public enum FlagExample
@@ -119,18 +119,11 @@ public enum FlagExample
 	Everything = ~0
 }
 
-[EnumFlag]
+[EnumToggles]
 public FlagExample enumFlag = FlagExample.Flag1 | FlagExample.Flag2 | FlagExample.Flag6;
 ```
 
-![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumflag1.png)
-
-```csharp
-[EnumFlag(EnumStyle.Button)]
-public FlagExample enumFlag = FlagExample.Flag1 | FlagExample.Flag2 | FlagExample.Flag6;
-```
-
-![](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumflag2.png)
+![inspector](https://github.com/arimger/Unity-Editor-Toolbox/blob/develop/Docs/enumtoggles.png)
 
 #### NotNullAttribute <a name="notnull"></a>
 
